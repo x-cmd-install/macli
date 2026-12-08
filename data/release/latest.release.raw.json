@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 384,
       "digest": "sha256:fddea2677c55d3f5d3bb085575470de58d1c9026594804d516bacb3f7b8003ed",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/BUILD_INFO.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9967,
       "digest": "sha256:b605785559bf11847771577d74211d7eada4d751b389d737e58c8b22d3c5ccee",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/macli-darwin-arm64.tar.xz.sigstore.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 10035,
       "digest": "sha256:44dcbd8b3cc5c7cb89ed71562156c2879ea738af0c435aeed7a4ac8a58d0384a",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/macli-darwin-universal.tar.xz.sigstore.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 10067,
       "digest": "sha256:fbe018655ac7e296017ddd06d46b47ddbf3e5d71e4a7d0606c4c8f233ff754a6",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/macli-darwin-x64.tar.xz.sigstore.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 22479,
       "digest": "sha256:75a37953eb7a507b62c19fd6a4b6cf30188d7d8ae241f5ce0a4b1766a75b934d",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/multiple.intoto.jsonl"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 359,
       "digest": "sha256:ffe6fa51f26fad36ddc37d159aea72ac343b154e93500f68dabe45003e9bb7cd",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/SHA256SUMS"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 10131,
       "digest": "sha256:f1d9d1000a12661bc8fd5bfab086c38f871bc61facb62e38fefa573b099edb86",
-      "download_count": 0,
+      "download_count": 1,
       "created_at": "2026-06-25T01:29:26Z",
       "updated_at": "2026-06-25T01:29:26Z",
       "browser_download_url": "https://github.com/ljh-sh/macli/releases/download/v0.5.0/SHA256SUMS.sigstore.json"
