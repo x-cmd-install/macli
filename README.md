@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 8 | 41 | 5 | 11 | 0 | 12 |
-| 360d | 2025-12-18 | 9 | 58 | 5 | 23 | 0 | 128 |
-| last720d | 2024-12-23 | 9 | 58 | 5 | 23 | 0 | 130 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-17 | 6 | 31 | 5 | 8 | 0 | 12 |
+| 360d | 2025-12-19 | 9 | 58 | 5 | 23 | 0 | 128 |
+| last720d | 2024-12-24 | 9 | 58 | 5 | 23 | 0 | 130 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for macli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:33:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:44:19Z._
