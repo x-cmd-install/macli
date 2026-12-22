@@ -1,0 +1,153 @@
+about:
+  description: "0.1MB macOS system tools for AI Agents. Native Apple frameworks. AI friendly with JSON/YAML output. Minimal context with maximum flexibility."
+  license: Apache-2.0
+  homepage: https://macli.ljh.sh
+  head: a78307f
+  archived: false
+  latestVersion: "v0.5.0"
+  latestRelease: "v0.5.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-22T06:57:09Z
+timeline:
+  created: 2026-02-21
+  lastCommit: 2026-07-19
+  lastVersion: 2026-06-25
+  lastRelease: 2026-06-25
+  lastPrerelease: 
+popularity:
+  star: 13
+  watcher: 0
+  fork: 1
+  release: 9
+  contributor: 3
+  pullRequest: 69
+  issue: 23
+language:
+  Swift: 146805
+  Objective-C: 46160
+  Shell: 21589
+  JavaScript: 3246
+totalBytes: 217800
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-23
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-23
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-25
+    release: 1
+    mergedPR: 4
+    openPR: 5
+    closedIssue: 0
+    openIssue: 0
+    commit: 7
+  last360d:
+    since: 2025-12-27
+    release: 9
+    mergedPR: 58
+    openPR: 5
+    closedIssue: 23
+    openIssue: 0
+    commit: 128
+  last720d:
+    since: 2025-01-01
+    release: 9
+    mergedPR: 58
+    openPR: 5
+    closedIssue: 23
+    openIssue: 0
+    commit: 130
+total:
+  release: 9
+  mergedPR: 58
+  openPR: 5
+  closedIssue: 23
+  openIssue: 0
+  commit: 130
+---
+path: /home/runner/.x-repo/github.com/ljh-sh/macli
+collectedAt: 2026-12-22T06:57:11Z
+loc:
+  Swift:
+    code: 3644
+    comments: 60
+    blanks: 485
+    files: 37
+  ObjectiveC:
+    code: 709
+    comments: 22
+    blanks: 189
+    files: 3
+  Sass:
+    code: 203
+    comments: 0
+    blanks: 42
+    files: 1
+  Bash:
+    code: 121
+    comments: 5
+    blanks: 19
+    files: 1
+  JavaScript:
+    code: 76
+    comments: 0
+    blanks: 14
+    files: 1
+  Html:
+    code: 65
+    comments: 0
+    blanks: 2
+    files: 1
+  Json:
+    code: 38
+    comments: 0
+    blanks: 0
+    files: 1
+  CHeader:
+    code: 31
+    comments: 6
+    blanks: 17
+    files: 4
+  Yaml:
+    code: 19
+    comments: 0
+    blanks: 5
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4158
+    blanks: 1616
+    files: 45
+  Text:
+    code: 0
+    comments: 169
+    blanks: 34
+    files: 1
+total:
+  code: 4974
+  comments: 4420
+  blanks: 2423
+  files: 96
+---
+
+---
