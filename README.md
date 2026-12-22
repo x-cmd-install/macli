@@ -24,16 +24,6 @@ Total: **4,906** lines of code across **43** files in the top 5 languages.
 | Bash | 121 | 5 | 19 | 1 |
 | JavaScript | 76 | 0 | 14 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **8.9 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
-- **Contributors** (3/10) — project has 1 contributing companies or organizations -- score normalized to 3
-
 ## Source
 
 - **Upstream**: <https://github.com/ljh-sh/macli>
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 1 | 7 | 5 | 0 | 0 | 7 |
-| 360d | 2025-12-26 | 9 | 58 | 5 | 23 | 0 | 128 |
-| last720d | 2024-12-31 | 9 | 58 | 5 | 23 | 0 | 130 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 1 | 4 | 5 | 0 | 0 | 7 |
+| 360d | 2025-12-27 | 9 | 58 | 5 | 23 | 0 | 128 |
+| last720d | 2025-01-01 | 9 | 58 | 5 | 23 | 0 | 130 |
 
 ## Release assets
 
@@ -90,4 +80,4 @@ Install metadata for macli lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:01:44Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:57:36Z._
